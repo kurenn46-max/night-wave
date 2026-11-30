@@ -1,0 +1,36 @@
+{
+  "id": "NW-030",
+  "previousRecord": "f17f261613123814672364ae7d5b55356d21f62d",
+  "previousTestStatus": "record exists; independent execution not reverified",
+  "sources": [
+    {
+      "name": "J-EGG500",
+      "url": "https://www.jodc.go.jp/data_set/jodc/jegg_intro_j.html",
+      "resolutionMeters": 500,
+      "limitations": "coastal gaps; distinguish measured/contour-derived and interpolated values",
+      "download": "https://www.jodc.go.jp/vpage/depth500_file_j.html"
+    },
+    {
+      "name": "National land numerical information",
+      "url": "https://nlftp.mlit.go.jp/ksj/gmlold/",
+      "type": "coastline"
+    },
+    {
+      "name": "coastline metadata",
+      "url": "https://data.e-gov.go.jp/data/dataset/env_20140904_0467/resource/a3685c6a-8cfd-45a2-b209-055e1b75b58e",
+      "licenseMetadata": "CC-BY; verify underlying dataset terms"
+    }
+  ],
+  "actualDownloadProbe": {
+    "command": "curl -IL --max-time 8 https://www.jodc.go.jp/vpage/depth500_file_j.html",
+    "output": "curl: (6) Could not resolve host: www.jodc.go.jp"
+  },
+  "regions": [
+    "Maizuru",
+    "Obama",
+    "Uchiura"
+  ],
+  "actualGeographyRecords": 0,
+  "actualDepthRecords": 0,
+  "decision": "No fabricated data. No baseline change. Public source documentation accessible through search, bulk data not acquired. GitHub third-party terrain dataset and redistribution eligibility not verified."
+}
