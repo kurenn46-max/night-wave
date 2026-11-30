@@ -1,0 +1,29 @@
+{
+  "id": "NW-039",
+  "blob": "df68948f46ee2b268afcdf2c91cac5c08a52b283",
+  "node": "v22.16.0",
+  "directImport": true,
+  "actual": {
+    "tangent": 1,
+    "entry": 1,
+    "none": null,
+    "syntheticBenchmarkMs": 11348.822982000002,
+    "segments": 127516,
+    "rays": 2128,
+    "projection": [
+      {
+        "lat": 35.49,
+        "geodesicM": 4537.0317006715195,
+        "fixedErrorM": 12.968299328480498,
+        "sphericalErrorM": -10.18952584238923
+      },
+      {
+        "lat": 35.53,
+        "geodesicM": 4534.782155404398,
+        "fixedErrorM": 15.2178445956024,
+        "sphericalErrorM": -10.194494366943218
+      }
+    ]
+  },
+  "limitations": "No independent water data retrieved or attempted in this run; no code fix; tangent and entry indistinguishable; benchmark synthetic; no adopted buoys; baseline unchanged"
+}
