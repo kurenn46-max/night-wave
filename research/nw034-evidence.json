@@ -1,0 +1,72 @@
+{
+  "id": "NW-034",
+  "source": "https://github.com/geolonia/japanese-admins",
+  "license": "README states CC BY 4.0 compatible; original terms not independently verified",
+  "blobs": [
+    "05cfb900a3bb5a2991973d475d49e9ede90d6f6d",
+    "e47a839e873a59e0d7385818b2051a60ddad8d0e",
+    "bc4a3f5df5864f07ffa97777ba222dd13dddf762"
+  ],
+  "polygons": 844,
+  "results": [
+    {
+      "center": [
+        135.34,
+        35.5
+      ],
+      "inside": false,
+      "insideCount": 35,
+      "outside": 86,
+      "ray": [
+        2.65,
+        0.7,
+        4.95,
+        0.4,
+        0.15,
+        2.2,
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "center": [
+        135.71,
+        35.53
+      ],
+      "inside": false,
+      "insideCount": 19,
+      "outside": 102,
+      "ray": [
+        1.45,
+        1.1,
+        0.65,
+        1.05,
+        4.8,
+        null,
+        null,
+        2
+      ]
+    },
+    {
+      "center": [
+        135.49,
+        35.53
+      ],
+      "inside": true,
+      "insideCount": 43,
+      "outside": 78,
+      "ray": [
+        null,
+        1.6,
+        0.05,
+        0.05,
+        0.05,
+        0.1,
+        0.75,
+        1.95
+      ]
+    }
+  ],
+  "method": "point in polygon, 121 grid points per center, 8 rays sampled every 50m up to 5km; null means no hit; origin inside polygon invalidates ray",
+  "limitations": "outside administrative polygons is not verified sea; neighboring municipalities absent; no independent reference or clipping; no wave heights"
+}
