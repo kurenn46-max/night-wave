@@ -1,0 +1,13 @@
+{
+  "id": "NW-043",
+  "rows": 266,
+  "directions": 2128,
+  "lookupChecks": 2128000,
+  "lookupMs": 323,
+  "repetitions": 1000,
+  "bytes": 44169,
+  "previousDirectMs": 63208,
+  "anomalyEvidenceBlob": "4ce5181551dde1ab954c2f51f3b015277a5f1274",
+  "limitations": "Lookup benchmark includes equality checks; direct timing historical NW041, not same run; lookup module not directly imported; no water validation yet; no interpolation; null means no entry within 5km, not open sea",
+  "reuse": "Wind and wave research only; no wind correction or wave generation; exact rounded coordinate and 45-degree bearing; invalidate on GIS or algorithm change"
+}
