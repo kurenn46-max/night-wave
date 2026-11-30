@@ -1,0 +1,3 @@
+function windWave(u,f,h){if(![u,f,h].every(Number.isFinite)||u<0||f<0||h<=0)throw RangeError('invalid SI inputs');if(!u||!f)return {height:0,period:0};const g=9.81,a=.71*u**1.23,x=g*h/a**2,y=g*f/a**2,A=Math.tanh(.53*x**.75),B=Math.tanh(.833*x**.375);return {height:.283*a*a/g*A*Math.tanh(.00565*y**.5/A),period:7.54*a/g*B*Math.tanh(.0379*y**(1/3)/B)}}
+function metrics(pairs){const a=pairs.filter(p=>Number.isFinite(p.obs)&&Number.isFinite(p.pred)&&p.obs>=0&&p.pred>=0);return {n:a.length,mae:a.length?a.reduce((s,p)=>s+Math.abs(p.pred-p.obs),0)/a.length:null,underRate:a.length?a.filter(p=>p.pred<p.obs).length/a.length:null}}
+export {windWave,metrics};
