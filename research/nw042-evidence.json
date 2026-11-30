@@ -1,0 +1,98 @@
+{
+  "id": "NW-042",
+  "mismatch": [
+    {
+      "p": [
+        135.338,
+        35.502
+      ],
+      "bearing": 90,
+      "old": null,
+      "new": 4.988409413967589,
+      "diff": null
+    },
+    {
+      "p": [
+        135.708,
+        35.528
+      ],
+      "bearing": 315,
+      "old": 2.3781539829662237,
+      "new": null,
+      "diff": null
+    },
+    {
+      "p": [
+        135.71,
+        35.532
+      ],
+      "bearing": 180,
+      "old": null,
+      "new": 4.998937505006882,
+      "diff": null
+    },
+    {
+      "p": [
+        135.714,
+        35.522
+      ],
+      "bearing": 225,
+      "old": null,
+      "new": 3.8645853209746366,
+      "diff": null
+    }
+  ],
+  "top": [
+    {
+      "p": [
+        135.48,
+        35.54
+      ],
+      "bearing": 135,
+      "old": 1.5399533752305605,
+      "new": 2.4117681145034915,
+      "diff": 871.814739272931
+    },
+    {
+      "p": [
+        135.704,
+        35.524
+      ],
+      "bearing": 135,
+      "old": 4.438715082029869,
+      "new": 3.6233853441885073,
+      "diff": 815.329737841362
+    },
+    {
+      "p": [
+        135.336,
+        35.49
+      ],
+      "bearing": 225,
+      "old": 1.7846694975326993,
+      "new": 1.4277448497338043,
+      "diff": 356.92464779889497
+    },
+    {
+      "p": [
+        135.498,
+        35.532
+      ],
+      "bearing": 315,
+      "old": 2.660531508605634,
+      "new": 2.3648625386818756,
+      "diff": 295.66896992375825
+    },
+    {
+      "p": [
+        135.348,
+        35.496
+      ],
+      "bearing": 225,
+      "old": 3.66819975521459,
+      "new": 3.617416886404841,
+      "diff": 50.78286880974892
+    }
+  ],
+  "limitations": "Saved result analysis only; cause not established; same-environment rerun and spatial index benchmark not executed; independent water not attempted; no production changes"
+}
