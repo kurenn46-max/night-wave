@@ -1,0 +1,102 @@
+{
+  "id": "NW-035",
+  "files": [
+    {
+      "path": "docs/26/26202.json",
+      "sha": "05cfb900a3bb5a2991973d475d49e9ede90d6f6d",
+      "name": "京都府舞鶴市"
+    },
+    {
+      "path": "docs/18/18204.json",
+      "sha": "e47a839e873a59e0d7385818b2051a60ddad8d0e",
+      "name": "福井県小浜市"
+    },
+    {
+      "path": "docs/18/18481.json",
+      "sha": "bc4a3f5df5864f07ffa97777ba222dd13dddf762",
+      "name": "福井県大飯郡高浜町"
+    },
+    {
+      "path": "docs/18/18483.json",
+      "sha": "40c9b4d377ee412fbf36fae911df5c120b19e863",
+      "name": "福井県大飯郡おおい町"
+    },
+    {
+      "path": "docs/26/26205.json",
+      "sha": "b4e254cdcdf49098ea955f2c360078df12cfddcd",
+      "name": "京都府宮津市"
+    },
+    {
+      "path": "docs/18/18501.json",
+      "sha": "2206f3a4e56f1235f7b835400efe9bc8d86cb62c",
+      "name": "福井県三方上中郡若狭町"
+    }
+  ],
+  "polygons": 1432,
+  "results": [
+    {
+      "center": [
+        135.34,
+        35.5
+      ],
+      "count": 86,
+      "candidates": [
+        [
+          135.33,
+          35.49
+        ],
+        [
+          135.33,
+          35.492
+        ],
+        [
+          135.332,
+          35.49
+        ]
+      ]
+    },
+    {
+      "center": [
+        135.71,
+        35.53
+      ],
+      "count": 102,
+      "candidates": [
+        [
+          135.7,
+          35.52
+        ],
+        [
+          135.7,
+          35.522
+        ],
+        [
+          135.7,
+          35.524
+        ]
+      ]
+    },
+    {
+      "center": [
+        135.49,
+        35.53
+      ],
+      "count": 78,
+      "candidates": [
+        [
+          135.48,
+          35.524
+        ],
+        [
+          135.48,
+          35.526
+        ],
+        [
+          135.48,
+          35.536
+        ]
+      ]
+    }
+  ],
+  "limitations": "Administrative exterior only, no independent water verification, no independent ray test, no original license verification, no wave heights."
+}
