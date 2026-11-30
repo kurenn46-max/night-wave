@@ -1,0 +1,43 @@
+{
+  "source": "199ec9244f96d3bf7e66c33458db38d1ba11c87d",
+  "sourceMatchesTest": true,
+  "tests": [
+    {
+      "name": "fresh",
+      "pass": true
+    },
+    {
+      "name": "boundary",
+      "pass": true
+    },
+    {
+      "name": "future",
+      "pass": true
+    },
+    {
+      "name": "missing",
+      "pass": true
+    },
+    {
+      "name": "zeroAge",
+      "pass": true
+    }
+  ],
+  "method": "equivalent JS predicate; not direct browser execution",
+  "static": {
+    "depth": true,
+    "overpass": true,
+    "date": true,
+    "wind": true,
+    "oldMerge": true
+  },
+  "browser": false,
+  "live": false,
+  "release": false,
+  "limitations": [
+    "point load lacks cancellation of previous requests",
+    "point load Promise.all couples wind and marine failure",
+    "AbortSignal.any and timeout Android compatibility not verified",
+    "removed research comparison UI and host cooldown; review before release"
+  ]
+}
