@@ -1,0 +1,15 @@
+{
+  "id": "NW-V25-ANDROID-001",
+  "candidateCommit": "826805e1e6e5f664326e7075640d30885b2d9fce",
+  "method": "user reported Android test",
+  "checks": {
+    "map": true,
+    "offshoreWave": true,
+    "windDirectionSpeed": null,
+    "dateHourScroll": true,
+    "mapInteraction": true
+  },
+  "confirmed": 4,
+  "total": 5,
+  "formalRelease": false
+}
