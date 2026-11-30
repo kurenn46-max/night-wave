@@ -1,0 +1,22 @@
+{
+  "id": "NW-V25-STABLE-004",
+  "source": "0a836480c459bba8437a0cf9d7ad5f8a47b3f3a2",
+  "checks": {
+    "missingDOM": [],
+    "mockStartup": true,
+    "dateButtons": 7,
+    "hourButtons": 24,
+    "profileHandler": true,
+    "geoHandler": true,
+    "importFiles": 4
+  },
+  "method": "all inline scripts executed in simulated DOM and Leaflet, module import declarations removed and dependency files checked separately; no actual browser",
+  "candidate": {
+    "path": "v25-rc/index.html",
+    "commit": "826805e1e6e5f664326e7075640d30885b2d9fce",
+    "exact": true
+  },
+  "live": false,
+  "android": false,
+  "formalRelease": false
+}
