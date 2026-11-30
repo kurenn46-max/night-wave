@@ -1,0 +1,3 @@
+function shoreDistance(p,ways){const k=111.195*Math.cos(p.lat*Math.PI/180);let best=Infinity;for(const w of ways)for(let i=1;i<w.length;i++){const a=w[i-1],b=w[i];const x=(a.lon-p.lon)*k,y=(a.lat-p.lat)*111.195,dx=(b.lon-a.lon)*k,dy=(b.lat-a.lat)*111.195;const l=dx*dx+dy*dy,t=l?Math.max(0,Math.min(1,-(x*dx+y*dy)/l)):0;best=Math.min(best,Math.hypot(x+t*dx,y+t*dy))}return Number.isFinite(best)?best:null}
+function coastalGate(depth,distance,ray,wind){return Number.isFinite(depth)&&depth>0&&Number.isFinite(distance)&&distance>=0&&distance<=2&&Number.isFinite(wind)&&wind>=0&&ray?.hit===true&&Number.isFinite(ray.fetchKm)&&ray.fetchKm>0}
+export {shoreDistance,coastalGate};
