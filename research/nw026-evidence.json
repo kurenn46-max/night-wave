@@ -1,0 +1,50 @@
+{
+  "id": "NW-026",
+  "date": "2026-11-30",
+  "baseline": "V2.2 RC unchanged",
+  "sources": [
+    "https://swanmodel.sourceforge.io/home.htm",
+    "https://doi.org/10.1029/98JC02622",
+    "https://www.jstage.jst.go.jp/article/kaigan/65/1/65_1_1471/_pdf",
+    "https://www.namidensetsu.com/help/contents/5694",
+    "https://m.bc01.com/news/31561",
+    "https://open-meteo.com/en/docs/marine-weather-api"
+  ],
+  "runtime": {
+    "swanrun": false,
+    "swan": false,
+    "docker": false,
+    "gfortran": "/usr/bin/gfortran",
+    "node": "v22.16.0"
+  },
+  "probe": {
+    "coordinates": [
+      [
+        "Maizuru",
+        35.5,
+        135.34
+      ],
+      [
+        "Obama",
+        35.53,
+        135.71
+      ],
+      [
+        "Uchiura",
+        35.53,
+        135.49
+      ]
+    ],
+    "types": [
+      "depth",
+      "marine",
+      "wind",
+      "coast"
+    ],
+    "attempted": 12,
+    "success": 0,
+    "error": "NameResolutionError: [Errno -3] Temporary failure in name resolution",
+    "coordinatesVerified": false
+  },
+  "decision": "Research only. No numerical coastal output or deployment. Fixed virtual buoys and nested SWAN recommended for future validation. Surfline detailed review pending. Browser network probe is next; no repeated server probe without environment change."
+}
