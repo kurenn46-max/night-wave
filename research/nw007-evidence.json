@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "f": 500,
+      "height": 0.10445763003528413,
+      "period": 1.0234040702893488
+    },
+    {
+      "f": 2000,
+      "height": 0.20804843787630833,
+      "period": 1.595892248454993
+    },
+    {
+      "f": 5000,
+      "height": 0.326252870905639,
+      "period": 2.1143339478108834
+    },
+    {
+      "f": 10000,
+      "height": 0.45519046933458607,
+      "period": 2.5855987232452713
+    },
+    {
+      "f": 20000,
+      "height": 0.6270212391377796,
+      "period": 3.1146806529726665
+    }
+  ],
+  "elapsedMs": 61,
+  "iterations": 100000,
+  "checksum": 85812.16629291228,
+  "tests": {
+    "zero": true,
+    "monotonic": true,
+    "depth": true,
+    "metrics": {
+      "n": 2,
+      "mae": 1,
+      "underRate": 0.5
+    },
+    "empty": {
+      "n": 0,
+      "mae": null,
+      "underRate": null
+    }
+  },
+  "actualComparison": {
+    "n": 0,
+    "mae": null,
+    "underRate": null
+  },
+  "limitations": "Reconstructed SPM equations; USGS source JS not inspected; synthetic tests only; actual coastline and bathymetry unavailable; no production integration."
+}
