@@ -1,0 +1,3 @@
+export function waveY(x,t,h,p){return Number.isFinite(h)&&h>=0&&Number.isFinite(p)&&p>0?h/2*Math.sin(2*Math.PI*(x-t/p)):null}
+export function holdOK(dx,dy,elapsed){return Math.hypot(dx,dy)<=10&&elapsed>=550}
+export function researchInput(wind,dir,depth,rays){if(![wind,dir,depth].every(Number.isFinite)||wind<0||depth<=0||!Array.isArray(rays)||rays.length!==16)return null;const r=rays[Math.round(((dir%360+360)%360)/22.5)%16];return r?.hit&&Number.isFinite(r.fetchKm)?r:null}
