@@ -1,0 +1,28 @@
+{
+  "name": "NIGHT GEO shared research policy",
+  "status": "research only",
+  "source": "https://github.com/geolonia/japanese-admins",
+  "evidence": [
+    "research/nw033-evidence.json",
+    "research/nw034-evidence.json",
+    "research/nw035-evidence.json"
+  ],
+  "reuse": [
+    "wind app",
+    "wave app",
+    "fishing map",
+    "future terrain-aware development"
+  ],
+  "rules": [
+    "reuse verified acquisition and polygon algorithms before new development",
+    "administrative exterior is not confirmed sea",
+    "verify original license before redistribution",
+    "wind shelter requires elevation and obstacles; no invented corrections",
+    "no production changes without validation"
+  ],
+  "metrics": {
+    "municipalities": 6,
+    "polygons": 1432,
+    "unverifiedCandidates": 266
+  }
+}
