@@ -1,0 +1,22 @@
+{
+  "id": "NW-DEPTH-STATIC-001",
+  "status": "blocked",
+  "source": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+  "dataset": "GEBCO_2026",
+  "resolution_arcseconds": 15,
+  "target": {
+    "lat": 35.526,
+    "lon": 135.48
+  },
+  "attempt": {
+    "url": "https://dap.ceda.ac.uk/bodc/gebco/global/gebco_2026/",
+    "result": "web access internal error; directory not retrieved"
+  },
+  "depth": null,
+  "redistribution_terms_verified": false,
+  "conversion": false,
+  "integration": false,
+  "release": false,
+  "alternative": "official user-defined area download; manual file acquisition not attempted",
+  "cost_added": 0
+}
