@@ -1,0 +1,29 @@
+{
+  "id": "NW-031",
+  "actual": [
+    {
+      "repo": "datasets/geo-countries",
+      "path": "data/countries.geojson",
+      "ref": "master",
+      "result": "404 no commit for ref master"
+    },
+    {
+      "repo": "johan/world.geo.json",
+      "path": "countries/JPN.geo.json",
+      "ref": "master",
+      "sha": "a22c252f7c0eb32a65b5944c7b3db0e0bc002c31",
+      "characters": 1646,
+      "features": 1,
+      "geometry": "MultiPolygon",
+      "decision": "rejected: coarse and README explicitly uncertain legal status"
+    }
+  ],
+  "sources": [
+    "https://www.jodc.go.jp/jodcweb/JDOSS/infoJEGG.html",
+    "https://eadas.env.go.jp/eiadb/ebidbs/Service/About?title=Gis"
+  ],
+  "bayValidatedRecords": 0,
+  "depthRecords": 0,
+  "dnsRetest": false,
+  "baseline": "not edited"
+}
