@@ -1,0 +1,18 @@
+{
+  "id": "NW-029",
+  "sourceBlob": "a1b8a44326346080ecf8d5558359188021811207",
+  "method": "Retrieved script manually transcribed into /tmp/nw.js; Python subprocess invoked Node v22.16.0 with VM mock DOM/fetch. No bytewise transcription verification.",
+  "commands": [
+    {
+      "command": "node --check /tmp/nw.js",
+      "exit": 0
+    },
+    {
+      "command": "node /tmp/testnw.cjs",
+      "exit": 0,
+      "stdout": "PASS coordinates\nPASS distance\nPASS depth\nPASS missing\nPASS hourly\nPASS coast\nPASS HTTP200\nPASS HTTP429 stop\nPASS abort stop\n9/9"
+    }
+  ],
+  "liveNetwork": "not tested",
+  "baseline": "V2.2 unchanged"
+}
