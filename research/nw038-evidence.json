@@ -1,0 +1,30 @@
+{
+  "id": "NW-038",
+  "moduleBlob": "df68948f46ee2b268afcdf2c91cac5c08a52b283",
+  "importAttempt": "unsupported import in exec",
+  "license": {
+    "year": 2026,
+    "identifier": "N03",
+    "license": "CC BY 4.0",
+    "crs": "JGD2011",
+    "source": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html",
+    "terms": "https://nlftp.mlit.go.jp/ksj/other/agreement_01.html",
+    "attribution": "国土数値情報（行政区域データ）（国土交通省）をGeoloniaおよびNIGHT GEOで加工",
+    "notes": "Some boundaries provisional; original page includes coastlines and administrative boundaries."
+  },
+  "windReuse": {
+    "inputs": "unit direction vector, local projected segments, max distance",
+    "outputs": "first boundary contact km or null; not land entry or wind attenuation",
+    "requirements": "independent water mask, polygon union, distinguish tangent vs entry, local latitude-aware projection, elevation and obstacles before wind correction",
+    "status": "research only"
+  },
+  "unverified": [
+    "direct module execution",
+    "tangent versus entry implementation",
+    "projection accuracy",
+    "runtime benchmark",
+    "independent water comparison"
+  ],
+  "adoptedBuoys": 0,
+  "baseline": "unchanged"
+}
