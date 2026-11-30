@@ -1,0 +1,22 @@
+{
+  "id": "NW-V25-ANDROID-002",
+  "candidateCommit": "826805e1e6e5f664326e7075640d30885b2d9fce",
+  "method": "user screenshot plus previous user report",
+  "confirmed": 5,
+  "total": 5,
+  "screenshot": {
+    "forecastTime": "2026-11-30 14:00 JST",
+    "waveM": 1.1,
+    "windMS": 3.7,
+    "windDirection": 211,
+    "waveDirection": 329,
+    "modelDistanceKm": 22.5,
+    "visibleAreaMarkers": 0
+  },
+  "limitations": [
+    "screenshot confirms display not forecast accuracy",
+    "tap interaction not independently observed",
+    "bay correction unavailable"
+  ],
+  "formalRelease": false
+}
