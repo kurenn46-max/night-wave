@@ -1,0 +1,32 @@
+{
+  "version": "2.5",
+  "status": "released-limited-forecast-only",
+  "url": "https://kurenn46-max.github.io/night-wave/v25-rc/",
+  "sourceBlob": "0a836480c459bba8437a0cf9d7ad5f8a47b3f3a2",
+  "android": {
+    "confirmed": 5,
+    "total": 5,
+    "method": "user report and screenshot",
+    "screenshot": {
+      "forecast": "2026-11-30T14:00+09:00",
+      "waveM": 1.1,
+      "windMS": 3.7,
+      "windDirectionDeg": 211,
+      "modelDistanceKm": 22.5
+    }
+  },
+  "syntax": "5/5 (imports excluded)",
+  "mockCommunication": "5/5",
+  "mockStartup": true,
+  "limitations": [
+    "offshore model forecast only; no harbor or bay correction",
+    "not for navigation or safety decisions",
+    "model grid can be distant",
+    "429 cooldown memory only",
+    "real failure and expiry scenarios not independently tested on Android",
+    "noncommercial use per displayed attribution; terms not independently audited"
+  ],
+  "decision": "designate existing tested URL as limited release without modifying tested HTML or previous production index",
+  "development": "stop",
+  "independentLiveVerification": false
+}
