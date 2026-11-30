@@ -1,0 +1,118 @@
+{
+  "id": "NW-044",
+  "tableBlob": "0f594f77f62a7213add341d0ba4dee1eea275995",
+  "lookupBlob": "8285f25926c6b79eca052611d42c9bab1b5c95d3",
+  "sourceMatches": true,
+  "rows": 266,
+  "n": 2128,
+  "pass": 2128,
+  "gp": 2128,
+  "tests": [
+    {
+      "name": "missing",
+      "actual": "missing",
+      "expected": "missing",
+      "pass": true
+    },
+    {
+      "name": "NaN",
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "pass": true
+    },
+    {
+      "name": "infinity",
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "pass": true
+    },
+    {
+      "name": "string",
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "pass": true
+    },
+    {
+      "name": "non45",
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "pass": true
+    },
+    {
+      "name": "negative",
+      "actual": 0.17618699585803038,
+      "expected": 0.17618699585803038,
+      "pass": true
+    },
+    {
+      "name": "360",
+      "actual": 0.22545636709501723,
+      "expected": 0.22545636709501723,
+      "pass": true
+    },
+    {
+      "name": "720",
+      "actual": 0.22545636709501723,
+      "expected": 0.22545636709501723,
+      "pass": true
+    },
+    {
+      "name": "stale",
+      "actual": "research-only",
+      "expected": "stale",
+      "pass": false
+    }
+  ],
+  "guardTests": [
+    {
+      "name": "version",
+      "actual": "stale",
+      "expected": "stale",
+      "pass": true
+    },
+    {
+      "name": "blob",
+      "actual": "stale",
+      "expected": "stale",
+      "pass": true
+    },
+    {
+      "name": "missing",
+      "actual": "missing",
+      "expected": "missing",
+      "pass": true
+    },
+    {
+      "name": "invalid",
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "pass": true
+    },
+    {
+      "name": "direction",
+      "actual": 0.17618699585803038,
+      "expected": 0.17618699585803038,
+      "pass": true
+    },
+    {
+      "name": "NaN",
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "pass": true
+    },
+    {
+      "name": "360",
+      "actual": 0.22545636709501723,
+      "expected": 0.22545636709501723,
+      "pass": true
+    },
+    {
+      "name": "non45",
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "pass": true
+    }
+  ],
+  "limitations": "Functions executed in JS, original source textual match flag recorded; saved module not directly imported; actualBlob must be independently verified by caller; no independent water confirmation; no production integration",
+  "status": "phase one research freeze"
+}
