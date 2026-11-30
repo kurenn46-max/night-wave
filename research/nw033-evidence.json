@@ -1,0 +1,82 @@
+{
+  "id": "NW-033",
+  "source": "https://github.com/geolonia/japanese-admins",
+  "origin": "MLIT N03 administrative polygons",
+  "attempts": [
+    [
+      "docs/26/26202.json",
+      "05cfb900a3bb5a2991973d475d49e9ede90d6f6d",
+      960326,
+      31593,
+      [
+        135.159256109,
+        35.380032775,
+        135.486861025,
+        35.714405793
+      ],
+      0.32880912053963574
+    ],
+    [
+      "docs/18/18204.json",
+      "e47a839e873a59e0d7385818b2051a60ddad8d0e",
+      530667,
+      17649,
+      [
+        135.588742724,
+        35.384386171,
+        135.860424721,
+        35.579549613
+      ],
+      0.3658731720021315
+    ],
+    [
+      "docs/18/18481.json",
+      "bc4a3f5df5864f07ffa97777ba222dd13dddf762",
+      483271,
+      15722,
+      [
+        135.449339274,
+        35.447993865,
+        135.610744228,
+        35.558048
+      ],
+      0.20094537127394313
+    ],
+    [
+      "amay077/JapanPrefGeoJson/prefs/26.geojson",
+      "d757863d150fe2d404bfaeb03aeac49cf03a950d",
+      108741,
+      1255,
+      [
+        134.85420227050798,
+        34.70593261718752,
+        136.05520629882798,
+        35.779197692871115
+      ],
+      2.1413296833979154
+    ],
+    [
+      "amay077/JapanPrefGeoJson/prefs/18.geojson",
+      "3d8fec72214c702f297ce96e0281dd9619197fcf",
+      100849,
+      1161,
+      [
+        135.44900512695304,
+        35.343734741210945,
+        136.83200073242202,
+        36.295600891113295
+      ],
+      4.429171820032746
+    ]
+  ],
+  "columns": [
+    "path",
+    "blob",
+    "characters",
+    "vertices",
+    "bbox",
+    "approxMaxSegmentKm"
+  ],
+  "limitations": "Administrative boundary not verified coastline, source terms not fully verified, no bathymetry, no clipping, no blob endpoint tested; no production data saved",
+  "baseline": "unchanged"
+}
