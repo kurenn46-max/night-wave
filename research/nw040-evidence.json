@@ -1,0 +1,25 @@
+{
+  "id": "NW-040",
+  "node": "v22.16.0",
+  "tests": "5/5",
+  "benchmark": {
+    "oldMs": 461.780423,
+    "newMs": 97.309513,
+    "polygons": 10000,
+    "rays": 1000
+  },
+  "projection": {
+    "origin": [
+      135.34,
+      35.49
+    ],
+    "target": [
+      135.39,
+      35.49
+    ],
+    "localM": 4537.031749192296,
+    "geodesicM": 4537.03170066894
+  },
+  "limitations": "simple rings only; holes unsupported; bbox linear scan not tree; synthetic tests; independent water not attempted; no adopted buoys; previous NW039 execution evidence not independently verified in this turn",
+  "baseline": "unchanged"
+}
