@@ -1,0 +1,41 @@
+{
+  "id": "NW-V25-STABLE-002",
+  "source": "0a836480c459bba8437a0cf9d7ad5f8a47b3f3a2",
+  "checks": [
+    {
+      "name": "retryDelay",
+      "present": true
+    },
+    {
+      "name": "requestJSON",
+      "present": true
+    },
+    {
+      "name": "load",
+      "present": true
+    },
+    {
+      "name": "render",
+      "present": true
+    }
+  ],
+  "staticChecks": {
+    "separateCache": true,
+    "separateTimes": true,
+    "staleGuard": true,
+    "abortCleanup": true,
+    "timeoutIncludesBody": true,
+    "rateLimit": true,
+    "areaShared": true,
+    "windIndependentTime": true
+  },
+  "method": "readback source inspection only; no direct runtime regression executed",
+  "runtime": "not executed",
+  "release": false,
+  "limitations": [
+    "429 cooldown is memory-only",
+    "parallel in-flight requests to same host can precede cooldown",
+    "Android and real API untested",
+    "initialization and profile interactions require browser test"
+  ]
+}
