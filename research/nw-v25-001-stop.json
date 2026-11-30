@@ -1,0 +1,28 @@
+{
+  "id": "NW-V25-001",
+  "target": "280e5afd76a3f9398803a398623e0ca2bef07957",
+  "branch": "experiment/v25-root-fix",
+  "checks": {
+    "sourceRetrieved": true,
+    "mainAheadBy": 2,
+    "changedFiles": [
+      "v25/index.html"
+    ],
+    "prWorkflowRuns": 0
+  },
+  "status": "blocked-stop",
+  "notExecuted": [
+    "live depth",
+    "live wind",
+    "research wave",
+    "map rendering",
+    "abort and freshness integration"
+  ],
+  "reason": "No callable workflow dispatch or Android browser control established; prior failed API paths not retried",
+  "sourceFindings": [
+    "bay record timestamp is assigned after wind response, while shared fetch cache can return older data",
+    "legacy area and coastal display paths remain separate from bay freshness guard"
+  ],
+  "release": "prohibited",
+  "partialTestsRepeated": false
+}
