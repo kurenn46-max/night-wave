@@ -1,0 +1,20 @@
+{
+  "sourceRetrieved": true,
+  "sourceSha": "d22f94c5641cd1faa25719d7b51c4032b12739de",
+  "networkAttempts": [
+    "overpass-api.de DNS failure",
+    "api.odb.ntu.edu.tw DNS failure",
+    "marine-api.open-meteo.com DNS failure"
+  ],
+  "actualCoastline": false,
+  "actualDepth": false,
+  "actualForecast": false,
+  "sites": [
+    "小浜湾",
+    "舞鶴湾",
+    "内浦湾"
+  ],
+  "actualResults": [],
+  "productionChanged": false,
+  "limitations": "Local planar approximation; input must cover search radius; no-hit is not proof of open ocean; depth and sea origin require validation; no diffraction or wave-height correction."
+}
