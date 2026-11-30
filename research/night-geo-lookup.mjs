@@ -1,0 +1,1 @@
+export function lookup(table,lon,lat,bearing){if(!Number.isFinite(lon)||!Number.isFinite(lat)||!Number.isInteger(bearing)||bearing%45!==0)return {status:"unsupported"};const key=[lon,lat].map(x=>x.toFixed(6)).join(",");const row=table.rows[key];if(!row)return {status:"missing"};return {status:"research-only",distanceKm:row[((bearing%360+360)%360)/45]};}
