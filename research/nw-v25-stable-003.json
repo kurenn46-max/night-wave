@@ -1,0 +1,53 @@
+{
+  "id": "NW-V25-STABLE-003",
+  "source": "0a836480c459bba8437a0cf9d7ad5f8a47b3f3a2",
+  "results": [
+    {
+      "name": "syntax-0",
+      "pass": true
+    },
+    {
+      "name": "syntax-1",
+      "pass": true
+    },
+    {
+      "name": "syntax-2",
+      "pass": true
+    },
+    {
+      "name": "syntax-3",
+      "pass": true
+    },
+    {
+      "name": "syntax-4",
+      "pass": true
+    },
+    {
+      "name": "wind-only",
+      "pass": true,
+      "display": "波高 取得なし / 波向（来る方向） 取得なし / 周期 取得なし / うねり 取得なし / うねり方向 取得なし / 周期 取得なし / 風速 4.0 m/s / 風向 取得なし / 白波推定 低"
+    },
+    {
+      "name": "wave-only",
+      "pass": true,
+      "display": "波高 1.0 m / 波向（来る方向） 取得なし / 周期 取得なし / うねり 取得なし / うねり方向 取得なし / 周期 取得なし / 風速 取得なし / 風向 取得なし / 白波推定 取得なし"
+    },
+    {
+      "name": "429",
+      "pass": true
+    },
+    {
+      "name": "timeout simulated clock",
+      "pass": true
+    },
+    {
+      "name": "cancel previous",
+      "pass": true
+    }
+  ],
+  "method": "actual extracted source with mock DOM, network, abort and timers; imports removed for syntax checks only",
+  "initialFullPage": "not tested",
+  "live": false,
+  "android": false,
+  "release": false
+}
